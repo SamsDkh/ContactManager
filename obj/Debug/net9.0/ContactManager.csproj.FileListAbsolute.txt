@@ -1,0 +1,14 @@
+C:\Users\samy.dakhlaoui\sources\ContactManager\bin\Debug\net9.0\ContactManager.exe
+C:\Users\samy.dakhlaoui\sources\ContactManager\bin\Debug\net9.0\ContactManager.deps.json
+C:\Users\samy.dakhlaoui\sources\ContactManager\bin\Debug\net9.0\ContactManager.runtimeconfig.json
+C:\Users\samy.dakhlaoui\sources\ContactManager\bin\Debug\net9.0\ContactManager.dll
+C:\Users\samy.dakhlaoui\sources\ContactManager\bin\Debug\net9.0\ContactManager.pdb
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.AssemblyInfoInputs.cache
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.AssemblyInfo.cs
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.csproj.CoreCompileInputs.cache
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.dll
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\refint\ContactManager.dll
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.pdb
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ContactManager.genruntimeconfig.cache
+C:\Users\samy.dakhlaoui\sources\ContactManager\obj\Debug\net9.0\ref\ContactManager.dll
