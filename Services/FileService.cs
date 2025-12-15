@@ -26,7 +26,7 @@ namespace ContactManager.Services
                 {
                     WriteIndented = true
                 });
-                using StreamWriter streamWriter = new(new FileStream(_filePath, FileMode.OpenOrCreate, FileAccess.ReadWrite));
+                using StreamWriter streamWriter = new(new FileStream(_filePath, FileMode.Append, FileAccess.ReadWrite));
                 streamWriter.Write(contactsJson);
                 return true;
             }
@@ -85,6 +85,10 @@ namespace ContactManager.Services
                         streamWriter.WriteLine($"{ct.Id},{ct.FirstName},{ct.LastName},{ct.Email},{ct.Phone},{ct.CreatedAt:yyyy-MM-dd},{ct.FullName},{ct.BirthDate:yyyy-MM-dd},{ct.Age}");
                     }
                     return true;
+                }
+                else
+                {
+                    Console.WriteLine($"Chemin du dossier introuvalble");
                 }
             }
             catch(DirectoryNotFoundException dex)

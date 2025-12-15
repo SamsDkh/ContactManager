@@ -15,14 +15,14 @@ namespace ContactManager.Utils
         public static void PrintSuccess(string message)
         {
             Console.ForegroundColor = ConsoleColor.Green;
-            System.Console.WriteLine($"✓ {message}");
+            Console.WriteLine($"✓ {message}");
             Console.ResetColor();
         }
 
         public static void PrintError(string message)
         {
             Console.ForegroundColor = ConsoleColor.Red;
-            System.Console.WriteLine($"✗ {message}");
+            Console.WriteLine($"✗ {message}");
             Console.ResetColor();
         }
 
@@ -31,7 +31,7 @@ namespace ContactManager.Utils
             string input;
             do
             {
-                System.Console.Write($"{prompt}:");
+                Console.Write($"{prompt}:");
                 input = Console.ReadLine();
                 if(string.IsNullOrWhiteSpace(input))
                     PrintError("Entré un texte valide.");
@@ -41,7 +41,7 @@ namespace ContactManager.Utils
 
         public static string ReadOptional(string prompt, string defaultValue)
         {
-            System.Console.Write($"{prompt} [{defaultValue}]:");
+            Console.Write($"{prompt} [{defaultValue}]:");
             string input = Console.ReadLine();
             return string.IsNullOrEmpty(input) ? defaultValue : input;
         }
@@ -50,13 +50,15 @@ namespace ContactManager.Utils
         {
             int number;
             string input;
+            bool isParsed;
             do
             {
-                System.Console.Write($"{prompt}:");
+                Console.Write($"{prompt}: ");
                 input = Console.ReadLine();
-                if (!int.TryParse(input, out number))
+                isParsed = int.TryParse(input, out number);
+                if (!isParsed)
                     PrintError("Erreur lors de la lecture du nombre entré.");
-            } while (!int.TryParse(input, out number));
+            } while (!isParsed);
             return number;
         }
 
